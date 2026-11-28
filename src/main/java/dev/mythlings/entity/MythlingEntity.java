@@ -2,6 +2,7 @@ package dev.mythlings.entity;
 
 import dev.mythlings.core.*;
 import dev.mythlings.entity.ai.*;
+import dev.mythlings.entity.ai.FollowOwnerGoal;
 import dev.mythlings.net.CaughtData;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.core.UUIDUtil;
